@@ -103,19 +103,19 @@
         {
           "name": "وجبة نص دجاج مشوية",
           "description": "(رز - بطاطا)",
-          "price": "30 د.ل",
+          "price": "32 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795283784493_825.jpg"
         },
         {
           "name": "وجبة دجاجة كاملة مشوية",
           "description": "(رز - بطاطا)",
-          "price": "55 د.ل",
+          "price": "60 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1794954062915_885.jpg"
         },
         {
           "name": "وجبة ربع دجاج مشوية",
           "description": "(رز - بطاطا)",
-          "price": "18 د.ل",
+          "price": "20 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795548848916_652.jpg"
         },
         {
@@ -327,19 +327,19 @@
         {
           "name": "وجبة شاورما شرائح",
           "description": "(رز - بطاطا)",
-          "price": "35 د.ل",
+          "price": "40 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795286527414_628.jpg"
         },
         {
           "name": "صحن شاورما عربي",
           "description": "",
-          "price": "40 د.ل",
+          "price": "45 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795109199088_502.jpg"
         },
         {
           "name": "صحن شاورما عربي مع شرائح",
           "description": "",
-          "price": "45 د.ل",
+          "price": "50 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795283213718_952.jpg"
         },
         {
@@ -357,7 +357,7 @@
         {
           "name": "وجبة فتة شاورما",
           "description": "",
-          "price": "25 د.ل",
+          "price": "30 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795037305180_140.jpg"
         }
       ]
