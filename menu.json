@@ -1006,49 +1006,49 @@
         {
           "name": "وجبة كنتاكي 3 قطع",
           "description": "(خبزة + بطاطا)",
-          "price": "30 د.ل",
+          "price": "35 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795274985598_338.jpg"
         },
         {
           "name": "وجبة كنتاكي 5 قطع",
           "description": "(خبزة + بطاطا)",
-          "price": "40 د.ل",
+          "price": "50 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795274988729_365.jpg"
         },
         {
           "name": "وجبة كنتاكي 9 قطع",
           "description": "(خبزة + بطاطا)",
-          "price": "65 د.ل",
+          "price": "80 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795274991713_755.jpg"
         },
         {
           "name": "وجبة سوبر مكس 12 قطعه",
           "description": "(خبزة + بطاطا)",
-          "price": "80 د.ل",
+          "price": "110 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795274995073_346.jpg"
         },
         {
           "name": "وجبة عائلية 15 قطعه",
           "description": "(خبزة + بطاطا)",
-          "price": "100 د.ل",
+          "price": "130 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795274997327_106.jpg"
         },
         {
           "name": "وجبة استربس",
           "description": "",
-          "price": "35 د.ل",
+          "price": "40 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795037508783_207.jpg"
         },
         {
           "name": "وجبة فتة استربس",
           "description": "",
-          "price": "30 د.ل",
+          "price": "35 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795037510549_920.jpg"
         },
         {
           "name": "وجبة ناتشوز بطاطا",
           "description": "",
-          "price": "30 د.ل",
+          "price": "35 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795037514145_819.jpg"
         }
       ]
