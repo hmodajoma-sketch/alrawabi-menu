@@ -670,7 +670,7 @@
         {
           "name": "وجبة كباب لحم",
           "description": "(3 أسياخ - رز - بطاطا)",
-          "price": "35 د.ل",
+          "price": "45 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795109362324_681.jpg"
         },
         {
@@ -682,49 +682,49 @@
         {
           "name": "وجبة كفتة لحم",
           "description": "",
-          "price": "45 د.ل",
+          "price": "55 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795187093097_563.jpg"
         },
         {
           "name": "وجبة كباب لحم بالجبنه",
           "description": "",
-          "price": "50 د.ل",
+          "price": "60 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795287588869_192.jpg"
         },
         {
           "name": "وجبة ليالي بالجبنة والمكسرات",
           "description": "",
-          "price": "50 د.ل",
+          "price": "60 د.ل",
           "image": ""
         },
         {
           "name": "وجبة حوت",
           "description": "(رز - بطاطا)",
-          "price": "60 د.ل",
+          "price": "65 د.ل",
           "image": ""
         },
         {
           "name": "كيلو كباب لحم",
           "description": "(14 سيخ - رز - بطاطا)",
-          "price": "130 د.ل",
+          "price": "170 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795279949835_0.jpg"
         },
         {
           "name": "نص كيلو كباب لحم",
           "description": "(7 أسياخ - رز - بطاطا)",
-          "price": "70 د.ل",
+          "price": "90 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795107225675_947.jpg"
         },
         {
           "name": "وجبة سوشي كباب لحم",
           "description": "",
-          "price": "35 د.ل",
+          "price": "45 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795109692055_962.jpg"
         },
         {
           "name": "وجبة سوشي كباب لحم بالجبنة",
           "description": "",
-          "price": "40 د.ل",
+          "price": "50 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795109693797_272.jpg"
         }
       ]
@@ -735,61 +735,61 @@
         {
           "name": "وجبة شيش طاووق",
           "description": "(3 أسياخ - رز - بطاطا)",
-          "price": "35 د.ل",
+          "price": "45 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795187095607_301.jpg"
         },
         {
           "name": "وجبة كباب دجاج",
           "description": "(3 أسياخ - رز - بطاطا)",
-          "price": "30 د.ل",
+          "price": "40 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795187097443_413.jpg"
         },
         {
           "name": "وجبة جناوح دجاج",
           "description": "(سيخين - رز - بطاطا)",
-          "price": "27 د.ل",
+          "price": "35 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1794949430228_269.jpg"
         },
         {
           "name": "وجبة كباب دجاج بالجبنه",
           "description": "",
-          "price": "45 د.ل",
+          "price": "55 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795287591325_926.jpg"
         },
         {
           "name": "وجبة نص دجاج مشوية",
           "description": "(رز - بطاطا)",
-          "price": "35 د.ل",
+          "price": "40 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795283622720_623.jpg"
         },
         {
           "name": "وجبة كفتة بالدجاج",
           "description": "(رز - بطاطا)",
-          "price": "40 د.ل",
+          "price": "50 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795274518870_62.jpg"
         },
         {
           "name": "كيلو شيش طاووق",
           "description": "(10 أسياخ - رز - بطاطا)",
-          "price": "110 د.ل",
+          "price": "150 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795037515710_610.jpg"
         },
         {
           "name": "نص كيلو شيش طاووق",
           "description": "(5 أسياخ - رز - بطاطا)",
-          "price": "60 د.ل",
+          "price": "80 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795283624553_835.jpg"
         },
         {
           "name": "كيلو كباب دجاج",
           "description": "(14 سيخ - رز - بطاطا)",
-          "price": "110 د.ل",
+          "price": "150 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795037517210_324.jpg"
         },
         {
           "name": "نصف كيلو كباب دجاج",
           "description": "",
-          "price": "60 د.ل",
+          "price": "80 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795283626393_676.jpg"
         }
       ]
@@ -800,55 +800,55 @@
         {
           "name": "وجبة مشكل صغير",
           "description": "(3 أسياخ - رز - بطاطا)",
-          "price": "35 د.ل",
+          "price": "45 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795109689685_736.jpg"
         },
         {
           "name": "وجبة مشكل صغير بالمكسرات",
           "description": "(3 أسياخ - رز - بطاطا)",
-          "price": "40 د.ل",
+          "price": "50 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795187099088_624.jpg"
         },
         {
           "name": "وجبة مشكل كبير",
           "description": "(5 أسياخ - رز - بطاطا)",
-          "price": "60 د.ل",
+          "price": "70 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795107145024_255.jpg"
         },
         {
           "name": "كيلو مشكل الروابي",
           "description": "(14 أسياخ - رز - بطاطا)",
-          "price": "150 د.ل",
+          "price": "190 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795187100816_243.jpg"
         },
         {
           "name": "نص كيلو مشكل الروابي",
           "description": "(7 أسياخ - رز - بطاطا)",
-          "price": "80 د.ل",
+          "price": "100 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795110349149_958.jpg"
         },
         {
           "name": "كيلو مشكل الروابي بالمكسرات",
           "description": "(16 أسياخ - رز - بطاطا)",
-          "price": "190 د.ل",
+          "price": "230 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795284866384_504.jpg"
         },
         {
           "name": "نصف كيلو مشكل الروابي بالمكسرات",
           "description": "(8 أسياخ - رز - بطاطا)",
-          "price": "100 د.ل",
+          "price": "120 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1794949036695_350.jpg"
         },
         {
           "name": "كيلو مشكل الروابي اكسترا",
           "description": "(16 أسياخ - رز - بطاطا - نص دجاجة)",
-          "price": "190 د.ل",
+          "price": "230 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795284523334_891.jpg"
         },
         {
           "name": "سفرة مشكل الروابي",
           "description": "(18 أسياخ - رز - بطاطا - نص دجاجة)",
-          "price": "250 د.ل",
+          "price": "300 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795108005250_22.jpg"
         }
       ]
@@ -1059,73 +1059,73 @@
         {
           "name": "مقلوبة دجاج",
           "description": "",
-          "price": "20 د.ل",
+          "price": "25 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795187102460_933.jpg"
         },
         {
           "name": "مقلوبة لحم",
           "description": "",
-          "price": "25 د.ل",
+          "price": "30 د.ل",
           "image": ""
         },
         {
           "name": "باقيت لحم",
           "description": "",
-          "price": "30 د.ل",
+          "price": "35 د.ل",
           "image": ""
         },
         {
           "name": "باقيت دجاج",
           "description": "",
-          "price": "25 د.ل",
+          "price": "30 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795111605389_143.jpg"
         },
         {
           "name": "تشيز ملفوف",
           "description": "",
-          "price": "27 د.ل",
+          "price": "33 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795280218555_476.jpg"
         },
         {
           "name": "لفايف كباب لحم",
           "description": "",
-          "price": "25 د.ل",
+          "price": "30 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795106818393_515.jpg"
         },
         {
           "name": "كورنو",
           "description": "",
-          "price": "25 د.ل",
+          "price": "30 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795187104304_356.jpg"
         },
         {
           "name": "صفيحة لحم",
           "description": "",
-          "price": "20 د.ل",
+          "price": "22 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795962210176_245.jpg"
         },
         {
           "name": "صفيحة لحم بالجبنة",
           "description": "",
-          "price": "25 د.ل",
+          "price": "28 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795280582135_273.jpg"
         },
         {
           "name": "صفيحة جبنة",
           "description": "",
-          "price": "15 د.ل",
+          "price": "18 د.ل",
           "image": ""
         },
         {
           "name": "كيلو صفيحة لحم",
           "description": "",
-          "price": "100 د.ل",
+          "price": "140 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795278584656_136.jpg"
         },
         {
           "name": "نص كيلو صفيحة لحم",
           "description": "",
-          "price": "50 د.ل",
+          "price": "70 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795278586469_689.jpg"
         }
       ]
@@ -1136,49 +1136,49 @@
         {
           "name": "بيتزا مرغريتا",
           "description": "",
-          "price": "20 د.ل",
+          "price": "22 د.ل",
           "image": ""
         },
         {
           "name": "بيتزا خضروات",
           "description": "",
-          "price": "22 د.ل",
+          "price": "24 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795962211835_712.jpg"
         },
         {
           "name": "بيتزا فقاع",
           "description": "",
-          "price": "24 د.ل",
+          "price": "26 د.ل",
           "image": ""
         },
         {
           "name": "بيتزا تن",
           "description": "",
-          "price": "26 د.ل",
+          "price": "28 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795280221284_129.jpg"
         },
         {
           "name": "بيتزا دجاج",
           "description": "",
-          "price": "28 د.ل",
+          "price": "30 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795110661984_550.jpg"
         },
         {
           "name": "بيتزا مشكل",
           "description": "",
-          "price": "32 د.ل",
+          "price": "35 د.ل",
           "image": ""
         },
         {
           "name": "بيتزا كباب لحم",
           "description": "",
-          "price": "28 د.ل",
+          "price": "30 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795284868726_667.jpg"
         },
         {
           "name": "بيتزا الروابي",
           "description": "",
-          "price": "37 د.ل",
+          "price": "40 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795106569434_639.jpg"
         }
       ]
@@ -1189,13 +1189,13 @@
         {
           "name": "سلاطة مشكل صغير",
           "description": "",
-          "price": "15 د.ل",
+          "price": "20 د.ل",
           "image": ""
         },
         {
           "name": "سلاطة مشكل كبير",
           "description": "",
-          "price": "20 د.ل",
+          "price": "25 د.ل",
           "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1795290076122_971.jpg"
         },
         {
@@ -1283,5 +1283,5 @@
       ]
     }
   ],
-  "updated": "2026-12-05"
+  "updated": "2026-12-09"
 }
