@@ -39,7 +39,7 @@
           "name": "وجبة حوت",
           "description": "(رز - بطاطا)",
           "price": "65 د.ل",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1798209460929_142.jpg"
         },
         {
           "name": "كيلو كباب لحم",
@@ -701,7 +701,7 @@
           "name": "وجبة حوت",
           "description": "(رز - بطاطا)",
           "price": "65 د.ل",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabi-menu/main/images/img_1798209424328_161.jpg"
         },
         {
           "name": "كيلو كباب لحم",
@@ -1283,5 +1283,5 @@
       ]
     }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-25"
 }
